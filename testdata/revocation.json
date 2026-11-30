@@ -1,0 +1,39 @@
+{
+  "title": "trust withdrawal with retained legacy projection, GF(3)",
+  "scenario": {
+    "field": 3,
+    "private_cols": [1, 2],
+    "public_cols": [0],
+    "fix_public": [0],
+    "versions": [
+      {
+        "id": "v1",
+        "map": [
+          [1, 1, 1],
+          [2, 1, 2],
+          [0, 2, 0]
+        ],
+        "projections": {
+          "partner": [0, 1, 2]
+        }
+      },
+      {
+        "id": "v2",
+        "map": [
+          [1, 0, 0],
+          [0, 1, 1]
+        ],
+        "projections": {
+          "partner": [],
+          "auditor": [1]
+        }
+      }
+    ],
+    "observations": [
+      {"version": "v1", "channel": "partner", "index": 0},
+      {"version": "v1", "channel": "partner", "index": 1},
+      {"version": "v1", "channel": "partner", "index": 2},
+      {"version": "v2", "channel": "auditor", "index": 1}
+    ]
+  }
+}

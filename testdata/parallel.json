@@ -1,0 +1,26 @@
+{
+  "title": "parallel publication: one version, two channels, GF(3)",
+  "scenario": {
+    "field": 3,
+    "private_cols": [1, 2],
+    "public_cols": [0],
+    "fix_public": [1],
+    "versions": [
+      {
+        "id": "v1",
+        "map": [
+          [1, 1, 1],
+          [2, 1, 2]
+        ],
+        "projections": {
+          "alpha": [0],
+          "beta": [1]
+        }
+      }
+    ],
+    "observations": [
+      {"version": "v1", "channel": "alpha", "index": 0},
+      {"version": "v1", "channel": "beta", "index": 1}
+    ]
+  }
+}
